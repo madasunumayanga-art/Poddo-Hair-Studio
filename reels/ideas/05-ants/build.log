@@ -1,9 +1,0 @@
-== voice: keep
-== aligning words to the voice
-matched 56 of 62 dur 21.08
-What@0.00 if@0.16 every@0.32 ant@0.56 on@0.88 Earth@1.04 vanished?@1.28 There@2.00 are@2.16 around@2.32 twenty@2.68 quadrillion@3.04 of@3.76 them,@3.92 roughly@4.48 two@4.69 and@4.90 a@5.10 half@5.31 million@5.52
-== music + sfx mix
-done (982556, 2) rms dB -22.150641471754962
-== rendering shots with 4 workers
-== final mux
-done: /home/user/Poddo-Hair-Studio/reels/ideas/05-ants/05-ants.mp4
